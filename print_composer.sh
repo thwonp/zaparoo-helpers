@@ -17,7 +17,7 @@
 # OUTPUT:
 #   - Creates a 'print_output' directory containing numbered page files
 #   - Pages are 8.5x11 inches at 300 DPI (2550x3300 pixels)
-#   - Each page fits 3 images (3 columns × 1 row)
+#   - Each page fits 9 images (3 columns × 3 rows)
 #   - Output files: page_001.png, page_002.png, etc.
 #
 # EXAMPLE:
