@@ -31,7 +31,7 @@ Run from the directory containing `template.png` and your system folders.
 **Requirements:**
 - ImageMagick 7.x (`magick` command)
   - I use https://github.com/SoftCreatR/imei/
-- Perl
+- Perl (usually installed by default)
 - A `template.png` (638×1012 px) in the current directory — see the `templates/` folder for options
 - System folders structured like:
   ```
@@ -41,7 +41,7 @@ Run from the directory containing `template.png` and your system folders.
   └── marquees/
       └── Metroid Fusion.png
   ```
-  Cover and marquee filenames must match exactly.
+  If not using a gamelist.xml, cver and marquee filenames must match exactly.
 
 ---
 
