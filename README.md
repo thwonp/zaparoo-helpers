@@ -30,6 +30,7 @@ Run from the directory containing `template.png` and your system folders.
 
 **Requirements:**
 - ImageMagick 7.x (`magick` command)
+  - I use https://github.com/SoftCreatR/imei/
 - Perl
 - A `template.png` (638×1012 px) in the current directory — see the `templates/` folder for options
 - System folders structured like:
