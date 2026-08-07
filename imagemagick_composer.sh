@@ -24,7 +24,7 @@
 #       └── gamelist.xml (optional - for proper game titles)
 #
 # FILE REQUIREMENTS:
-#   - Cover and marquee filenames MUST match exactly (e.g., Game1.png)
+#   - If not using a gamelist.xml, cover and marquee filenames MUST match exactly (e.g., Game1.png)
 #   - Images can be PNG, JPG, or JPEG format
 #   - Covers can be any size (will be resized to fit 589x713 max)
 #   - Marquees can be any size (will be resized to fit 589x109 max)
